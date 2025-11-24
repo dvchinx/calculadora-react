@@ -102,7 +102,7 @@ const Contador = () => {
             </div>
             
             <div className="calculadora-operaciones">
-                <button onClick={reiniciar} className="btn-limpiar">C</button>
+                <Button onClick={reiniciar} className="btn-limpiar">C</Button>
                 <Button onClick={dividir} className="btn-operacion">÷</Button>
                 <Button onClick={multiplicar} className="btn-operacion">×</Button>
                 <Button onClick={restar} className="btn-operacion">-</Button>
